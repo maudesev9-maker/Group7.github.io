@@ -1,0 +1,61 @@
+body {background-color: rgb(239, 246, 254);}
+h1.title {position: fixed; 
+    z-index: 2;
+    left:0%; 
+    top:-3.6%; 
+    color:white; 
+    background-color: rgb(45, 78, 99); 
+    padding: 10px 13px; 
+    width: 99.2%;
+    border:5px solid rgb(29, 17, 78)}
+div.sidebar {position: fixed;
+    z-index: 1; 
+    left: 0; top:10%; 
+    line-height: 500%; 
+    background-color: rgb(45, 78, 99); 
+    height: 500em;
+    width: 22em;
+    border: 5px solid rgb(29, 17, 78)}
+div.main {position:absolute; 
+    left: 30%; top:10%; 
+    width:850px; 
+    height:5930px; 
+    border: 1px solid rgb(13, 13, 72);
+    padding: 8px;
+    margin-top: 2.5%;
+}
+ol > li::marker {
+    font-weight: bold;
+    color: rgb(52, 64, 90);}
+img.a-image {height: 350px; 
+    width:600px;
+    background-color: rgb(52, 64, 90);
+    padding: 10px;
+    border: 1px solid gray;
+    outline: 1px solid rgb(19, 22, 31);
+    outline-offset: 5px;}
+a {color: white; 
+    font-family: Lucida Sans;}
+img.APEC {position: fixed; 
+    z-index: 3; 
+    top: 2%; 
+    right: 1%;}
+p.Copyright {position: fixed; 
+    z-index: 4; 
+    top: 1%; 
+    left: 50%; 
+    right: 0; 
+    color:rgb(29, 26, 46);
+    letter-spacing: 2px;}
+h2#Part1 {color:rgb(58, 61, 92)}
+section.Discussion {color: rgb(39, 37, 53);}
+h2#Part2 {color:rgb(58, 61, 92)}
+article.Problems {color: rgb(58, 61, 92);}
+h1#Part3 {color:rgb(58, 61, 92)}
+h3.focus {color: rgb(57, 50, 67);}
+h1#Part4 {color: rgb(58, 61, 92);}
+div.Empathize {color: rgb(57, 50, 57)}
+div.Define {color: rgb(57, 50, 57);}
+div.Ideate {color: rgb(57, 50, 57);}
+div.Prototype {color: rgb(57, 50, 67);}
+div.Test {color: rgb(57, 50, 67);}
